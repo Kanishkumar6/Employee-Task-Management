@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "StudentTaskManager",
+    "name": "Employee Task Management",
     "slug": "StudentTaskManager",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -25,6 +25,10 @@
       "eas": {
         "projectId": "189bf9a0-63c1-4da6-b4a0-30a8a8e52a85"
       }
-    }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sqlite"
+    ]
   }
 }
